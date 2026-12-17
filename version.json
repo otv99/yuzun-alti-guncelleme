@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "code": 10500,
+  "version": "1.5.1",
+  "code": 10501,
   "url": "https://raw.githubusercontent.com/otv99/yuzun-alti-guncelleme/main/yuzun-alti.apk",
-  "notes": "Adım takibi kaldırıldı, pil dostu. Arayüz ve animasyonlar yenilendi; kapladığı alan Ayarlar'da görünüyor."
+  "notes": "Açılış sağlamlaştırıldı, hata kaydı eklendi. Adım takibi yok, pil dostu; yeni arayüz ve animasyonlar."
 }
