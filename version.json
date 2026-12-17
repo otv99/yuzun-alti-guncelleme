@@ -1,6 +1,6 @@
 {
-  "version": "1.3.2",
-  "code": 10302,
+  "version": "1.4.0",
+  "code": 10400,
   "url": "https://raw.githubusercontent.com/otv99/yuzun-alti-guncelleme/main/yuzun-alti.apk",
-  "notes": "Adım okumada yedek yol ve adım tanısı; güncelleme denetimi düzeltmesi."
+  "notes": "Adımlar artık telefonun kendi adım sayacından sayılıyor; Samsung Health gerekmiyor."
 }
