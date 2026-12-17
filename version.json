@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "code": 10400,
+  "version": "1.5.0",
+  "code": 10500,
   "url": "https://raw.githubusercontent.com/otv99/yuzun-alti-guncelleme/main/yuzun-alti.apk",
-  "notes": "Adımlar artık telefonun kendi adım sayacından sayılıyor; Samsung Health gerekmiyor."
+  "notes": "Adım takibi kaldırıldı, pil dostu. Arayüz ve animasyonlar yenilendi; kapladığı alan Ayarlar'da görünüyor."
 }
