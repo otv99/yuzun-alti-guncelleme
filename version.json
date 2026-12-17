@@ -1,6 +1,6 @@
 {
-  "version": "1.5.6",
-  "code": 10506,
+  "version": "1.5.7",
+  "code": 10507,
   "url": "https://raw.githubusercontent.com/otv99/yuzun-alti-guncelleme/main/yuzun-alti.apk",
-  "notes": "Uygulama içi güncelleme denemesi."
+  "notes": "Güvenlik iyileştirmesi: uygulama yayın sürümü olarak derlendi."
 }
